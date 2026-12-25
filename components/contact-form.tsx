@@ -54,6 +54,10 @@ export function ContactForm() {
       );
 
       toast.success("Thank you. We will be in touch soon.");
+      if (typeof window !== "undefined") {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: "generate_lead", lead_form: "contact" });
+      }
       trackMetaEvent("Contact", {
         content_name: "Contact Form",
         content_category: "Contact",
