@@ -57,6 +57,10 @@ export function ContactForm() {
       if (typeof window !== "undefined") {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({ event: "generate_lead", lead_form: "contact" });
+        const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+        w.gtag?.("event", "conversion", {
+          send_to: "AW-18656410681/1mqoCO7QxdQdELn4iMBF",
+        });
       }
       trackMetaEvent("Contact", {
         content_name: "Contact Form",
