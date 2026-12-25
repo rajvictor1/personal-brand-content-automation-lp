@@ -4,6 +4,7 @@ import "./globals.css";
 import { cn } from "@/lib/utils";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
+import { ChromeGate } from "@/components/chrome-gate";
 import { Toaster } from "@/components/ui/sonner";
 import { CookieConsent } from "@/components/cookie-consent";
 import { GoogleAnalyticsPageView, GoogleAnalyticsScripts } from "@/components/google-analytics";
@@ -109,9 +110,9 @@ export default function RootLayout({
       <body className="min-h-screen bg-background text-foreground antialiased selection:bg-primary/30 selection:text-white">
         <GoogleAnalyticsPageView />
         <MetaPixelPageView />
-        <Header />
-        <main className="relative overflow-hidden">{children}</main>
-        <Footer />
+        <ChromeGate header={<Header />} footer={<Footer />}>
+          <main className="relative overflow-hidden">{children}</main>
+        </ChromeGate>
         <Toaster position="bottom-right" richColors />
         <CookieConsent />
         <ChatWidget />
