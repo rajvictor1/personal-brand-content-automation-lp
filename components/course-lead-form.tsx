@@ -8,12 +8,7 @@ import { Label } from "@/components/ui/label";
 import emailjs from "@emailjs/browser";
 import { toast } from "sonner";
 
-const STATUS_OPTIONS = [
-  "Student / fresher",
-  "Working marketer, writer or freelancer",
-  "Business owner or agency",
-  "Career switcher",
-];
+const STATUS_OPTIONS = ["Student", "Working professional", "Business owner", "Freelancer"];
 
 export function CourseLeadForm({ courseName }: { courseName: string }) {
   const [loading, setLoading] = useState(false);
@@ -68,7 +63,7 @@ export function CourseLeadForm({ courseName }: { courseName: string }) {
         <Input id="name" name="name" required placeholder="Your name" />
       </div>
       <div className="space-y-2">
-        <Label htmlFor="phone">Phone (WhatsApp preferred) *</Label>
+        <Label htmlFor="phone">Mobile *</Label>
         <Input id="phone" name="phone" type="tel" required placeholder="+91 98765 43210" />
       </div>
       <div className="space-y-2">
@@ -76,7 +71,7 @@ export function CourseLeadForm({ courseName }: { courseName: string }) {
         <Input id="email" name="email" type="email" required placeholder="you@example.com" />
       </div>
       <div className="space-y-2">
-        <Label htmlFor="status">Current status *</Label>
+        <Label htmlFor="status">I am a… *</Label>
         <select
           id="status"
           name="status"
@@ -96,8 +91,11 @@ export function CourseLeadForm({ courseName }: { courseName: string }) {
       </div>
       <Button type="submit" className="w-full" disabled={loading}>
         {loading ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Send className="mr-2 h-4 w-4" />}
-        Book my free demo class
+        Reserve My Seat
       </Button>
+      <p className="text-center text-xs text-muted-foreground">
+        We&apos;ll call you to confirm your slot. No spam.
+      </p>
     </form>
   );
 }
