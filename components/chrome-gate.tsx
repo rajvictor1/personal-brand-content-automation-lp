@@ -14,7 +14,7 @@ export function ChromeGate({
   children: ReactNode;
 }) {
   const pathname = usePathname() ?? "";
-  if (pathname.startsWith("/seo-aeo-geo-course-delhi")) {
+  if (pathname.startsWith("/course")) {
     return <>{children}</>;
   }
   return (

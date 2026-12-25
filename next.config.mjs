@@ -15,6 +15,15 @@ const withMDX = nextMDX({
 const nextConfig = {
   images: { unoptimized: true },
   pageExtensions: ["js", "jsx", "mdx", "ts", "tsx"],
+  async redirects() {
+    return [
+      {
+        source: "/seo-aeo-geo-course-delhi",
+        destination: "/course/seo-course",
+        permanent: false,
+      },
+    ];
+  },
   async headers() {
     return [
       {

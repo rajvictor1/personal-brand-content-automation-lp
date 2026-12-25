@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "SEO, AEO & GEO Course in Delhi | 4 Weeks | ₹5,500",
   description:
     "Learn SEO, AEO and GEO in 4 weeks with live projects in Delhi. Fee ₹5,500. Book your free demo class today.",
-  alternates: { canonical: "https://www.brandops.site/seo-aeo-geo-course-delhi" },
+  alternates: { canonical: "https://www.brandops.site/course/seo-course" },
   robots: { index: false, follow: false },
 };
 
