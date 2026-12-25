@@ -100,8 +100,13 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());`,
+  gtag('js', new Date());
+  gtag('config', 'AW-18656410681');`,
           }}
+        />
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=AW-18656410681"
         />
         <GoogleAnalyticsScripts />
         <MetaPixelScripts />
